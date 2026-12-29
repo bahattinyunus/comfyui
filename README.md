@@ -2,9 +2,6 @@
 
 # ComfyUI
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **The most powerful and modular AI engine for content creation.**
 
 
